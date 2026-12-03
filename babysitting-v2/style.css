@@ -1,0 +1,506 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+header {
+  background-image: url("svg/back1.svg");
+  background-size: cover;
+  min-height: 100vh;
+  background-position: center;
+  padding-top: 7.25rem; /* nav 4.5rem + marquee 2.75rem */
+  box-sizing: border-box;
+}
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 4.5rem;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-bottom: 0.1rem solid #d9f76b;
+}
+.nav-text {
+  display: flex;
+  list-style: none;
+  gap: 4rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-text a {
+  padding: 0.4rem 0.7rem 0.4rem 0.7rem;
+  text-decoration: none;
+  color: #2a2828;
+  font-weight: bold;
+  font-size: larger;
+  transition: 0.2s;
+}
+.nav-text a:hover {
+  background-color: #f3a9d9;
+  border-radius: 1rem;
+}
+.header-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 7rem;
+  margin-left: 15rem;
+}
+
+.header-text img {
+  max-width: 10vw;
+  height: auto;
+  margin-left: 8rem;
+}
+.header-text h1 {
+  color: #2a2828;
+  font-size: 3rem;
+}
+.header-text h2 {
+  margin-left: 5rem;
+}
+/*----------------------------------------------------*/
+.marquee {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  height: 2.75rem;
+  background-color: #f3a9d9;
+}
+.marquee-content {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+.marquee-group {
+  display: flex;
+  justify-content: space-around; /* reparte las frases a lo ancho */
+  flex-shrink: 0;
+  min-width: 100vw;
+  gap: 3rem; /* espacio mínimo entre frases */
+  padding-right: 3rem; /* mismo espacio entre el final de un grupo y el inicio del otro */
+}
+.marquee-group span {
+  font-weight: bold;
+  color: #2a2828;
+  white-space: nowrap;
+}
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+/*----------------------------------------------------*/
+
+.about-us {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-left: 15rem;
+  padding-right: 15rem;
+  min-height: 70vh;
+  background-color: #f4f7e8;
+}
+.us-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nannies-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  background-image: url("svg/back3.svg");
+  background-size: cover;
+  min-height: 100vh;
+  background-position: center;
+}
+
+.nannies-title {
+  margin-top: 1rem;
+  margin-bottom: 4rem;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 7rem;
+  margin-bottom: 4rem;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  width: clamp(15rem, 20vw, 22rem);
+  border: 0.2rem solid #d9f76b;
+  border-radius: 0.5rem;
+  background-color: #f4f7e8;
+  box-shadow: 0.1rem 0.1rem 4rem 0.1rem rgb(0, 0, 0);
+  transition: 0.2s;
+}
+.card:hover {
+  transform: translateY(-0.3rem);
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  text-align: center;
+}
+.card-img {
+  width: 100%;
+  height: 22rem;
+  object-fit: cover;
+  display: block;
+}
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2a2828;
+  margin: 0 0 0.3rem;
+}
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+.btn-about {
+  margin: 0 auto 1.2rem;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 1rem;
+  background-color: #f3a9d9;
+  color: #2a2828;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn-about:hover {
+  background-color: #d9f76b;
+}
+.social img {
+  width: 1.8rem;
+  height: 1.8rem;
+  transition: 0.2s;
+}
+.social:hover img {
+  transform: scale(1.15);
+}
+
+.service-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 3rem 4rem;
+  padding-top: 4rem;
+}
+
+.services-content {
+  display: flex;
+  flex-wrap: wrap; /* en celular se apilan solos */
+  justify-content: center;
+  align-items: center;
+  gap: 10rem;
+  margin: 0 3rem;
+}
+
+.services-list {
+  flex: 2 1 30rem;
+  max-width: 45rem;
+  margin-bottom: 10rem;
+  padding: 1.5rem 2rem;
+  list-style: none;
+  background-color: white;
+  border: 0.2rem solid #d9f76b;
+  border-radius: 1rem;
+  box-sizing: border-box;
+}
+
+.services-list li {
+  position: relative;
+  padding: 1rem 0 1rem 2rem;
+  border-bottom: 0.1rem solid #f9dbff;
+}
+.services-list li:last-child {
+  border-bottom: none;
+}
+
+.services-list li::before {
+  content: "♥";
+  position: absolute;
+  left: 0;
+  top: 1rem;
+  color: #f3a9d9;
+}
+
+.services-list h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #2a2828;
+}
+
+.services-list p {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+.rate {
+  position: relative;
+  overflow: hidden; /* el brillo no se sale de la caja */
+  flex: 1 1 15rem;
+  max-width: 20rem;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #f9d3ec, #e07ab8 50%, #f9d3ec);
+  border-radius: 1rem;
+  box-shadow: 0 0.3rem 1rem rgb(0, 0, 0);
+}
+
+/* franja de luz que cruza la caja */
+.rate::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: shine 3s infinite;
+  pointer-events: none; /* no bloquea el clic del botón */
+}
+
+@keyframes shine {
+  to {
+    left: 125%;
+  }
+}
+
+.rate p {
+  font-size: 1.5rem;
+  font-weight: bolder;
+  color: white;
+}
+
+.price {
+  display: block; /* el número en su propia línea */
+  font-size: 3rem;
+  line-height: 1.1;
+  text-shadow: 0 0.1rem 0.3rem rgba(0, 0, 0, 0.3);
+}
+
+.rate a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 1rem;
+  background-color: white;
+  color: #2a2828;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.rate a:hover {
+  background-color: #d9f76b;
+  transform: scale(1.1);
+}
+
+.footer {
+  background-color: #2a2828;
+  color: #f4f7e8;
+  border-top: 0.3rem solid #d9f76b;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap; /* en celular se apilan solas */
+  justify-content: space-around;
+  gap: 2rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.footer-col {
+  flex: 1 1 14rem;
+}
+
+.footer-col h3 {
+  margin: 0 0 1rem;
+  color: #f3a9d9;
+}
+
+.footer-col p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 0.6rem;
+}
+
+.footer a {
+  color: #f4f7e8;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.footer a:hover {
+  color: #d9f76b;
+}
+
+.footer-bottom {
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  border-top: 0.1rem solid rgba(255, 255, 255, 0.15);
+}
+.footer-bottom p {
+  margin: 0;
+}
+
+.whatsbtn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: #25d366;
+  border-radius: 1rem;
+  box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.3);
+  transition: 0.2s;
+}
+
+.whatsbtn img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.whatsbtn:hover {
+  transform: scale(1.1);
+}
+
+.whatsbtn-label {
+  position: absolute;
+  right: calc(100% + 0.8rem); /* a la izquierda del botón, con un espacio */
+  padding: 0.4rem 0.8rem;
+  border-radius: 1rem;
+  background-color: #2a2828;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: bold;
+  white-space: nowrap; /* que el texto no se parta en dos líneas */
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s;
+}
+
+.whatsbtn:hover .whatsbtn-label {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  /* NAV: los links pasan a otra línea si no caben */
+  header {
+    padding-top: 8.75rem; /* nav 6rem + marquee 2.75rem */
+  }
+  .nav {
+    height: 6rem;
+  }
+  .nav-text {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+    padding: 0 1rem;
+  }
+  .nav-text a {
+    font-size: 1rem;
+  }
+
+  /* HEADER: centrado y sin márgenes enormes */
+  .header-text {
+    align-items: center;
+    margin: 4rem 1rem 0;
+    text-align: center;
+  }
+  .header-text img {
+    max-width: 30vw;
+    margin-left: 0;
+  }
+  .header-text h1 {
+    font-size: 2rem;
+  }
+  .header-text h2 {
+    margin-left: 0;
+  }
+
+  /* ABOUT: menos padding lateral */
+  .about-us {
+    padding: 3rem 1.5rem;
+  }
+
+  /* CARDS: una debajo de otra, casi todo el ancho */
+  .cards {
+    gap: 3rem;
+  }
+  .card {
+    width: 85%;
+  }
+  .card-img {
+    height: 20rem;
+  }
+
+  /* SERVICES: lista y tarifa apiladas */
+  .services-content {
+    gap: 2rem;
+    margin: 0 1rem 3rem;
+  }
+  .services-list {
+    margin-bottom: 0;
+  }
+}
