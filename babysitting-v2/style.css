@@ -60,13 +60,14 @@ header {
   background-color: #f3a9d9;
   border-radius: 1rem;
 }
+
 .header-text {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
   margin-top: 7rem;
-  margin-left: 15rem;
+  margin-left: 10rem;
 }
 
 .header-text img {
@@ -76,10 +77,11 @@ header {
 }
 .header-text h1 {
   color: #2a2828;
-  font-size: 3rem;
+  font-size: 1.7rem;
 }
 .header-text h2 {
-  margin-left: 5rem;
+  font-size: 1.1rem;
+  font-weight: 300;
 }
 /*----------------------------------------------------*/
 .marquee {
@@ -414,7 +416,7 @@ header {
   border-radius: 1rem;
   box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.3);
   transition: 0.2s;
-  margin-bottom: 7rem;
+  margin-bottom: 4rem;
 }
 
 .whatsbtn img {
