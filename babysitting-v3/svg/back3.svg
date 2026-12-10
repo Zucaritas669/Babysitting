@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1092 416" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+    <clipPath id="frame"><rect width="1092" height="416"/></clipPath>
+    <path id="blob" d="M -170,-120 C -150,-170 -60,-190 10,-175 C 80,-195 160,-190 175,-130 C 190,-70 150,-30 175,30 C 195,90 170,150 110,175 C 50,195 0,170 -50,190 C -110,205 -170,170 -175,110 C -180,50 -140,20 -165,-40 C -175,-70 -180,-95 -170,-120 Z"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1092" height="416" fill="#f4f7e8"/>
+
+    <g filter="url(#blur)">
+      <ellipse cx="1012" cy="120" rx="200" ry="150" fill="#e4bff5"/>
+      <ellipse cx="1032" cy="400" rx="130" ry="90"  fill="#f0f6d2"/>
+      <ellipse cx="762"  cy="20"  rx="170" ry="80"  fill="#f7f9ee"/>
+      <ellipse cx="692"  cy="300" rx="190" ry="130" fill="#e6c6f8"/>
+      <ellipse cx="532"  cy="410" rx="140" ry="80"  fill="#f2a6d6"/>
+      <ellipse cx="402"  cy="40"  rx="120" ry="110" fill="#f3a9d9"/>
+      <ellipse cx="332"  cy="250" rx="100" ry="140" fill="#ecc8f7"/>
+      <ellipse cx="82"   cy="200" rx="150" ry="190" fill="#d9f76b"/>
+      <ellipse cx="192"  cy="0"   rx="120" ry="60"  fill="#e9f5a8"/>
+    </g>
+
+    <g transform="translate(262 212)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round">
+      <use href="#blob" transform="scale(1)"/>
+      <use href="#blob" transform="scale(.88) rotate(-3)"/>
+      <use href="#blob" transform="scale(.76) rotate(-6)"/>
+      <use href="#blob" transform="scale(.65) rotate(-9)"/>
+      <use href="#blob" transform="scale(.54) rotate(-12)"/>
+      <use href="#blob" transform="scale(.44) rotate(-15)"/>
+      <use href="#blob" transform="scale(.35) rotate(-18)"/>
+      <use href="#blob" transform="scale(.26) rotate(-21)"/>
+      <use href="#blob" transform="scale(.17) rotate(-24)"/>
+    </g>
+  </g>
+</svg>
