@@ -32,6 +32,7 @@
             <li><a href="#nannies">Nannies</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#rates">Rates</a></li>
+            <li><a href="#gallery">Gallery</a></li>
           </ul>
         </nav>
         <div class="marquee">
@@ -63,17 +64,19 @@
       <div class="hero">
         <div class="header-text">
           <h1>Trusted Babysitters & Nannies in Nosara, Costa Rica</h1>
-          <h2>
+          <p>
             Looking for a trusted babysitter or nanny in Nosara, Costa Rica?
-            <br />
-            Nosara Nannies offers caring and flexible <br />
-            childcare for babies and children up to 10 years old
-          </h2>
-          <a href="https://wa.me/50684971636" target="_blank" rel="noopener">
-            Ask for availability
+            Nosara Nannies offers caring and flexible childcare for babies and
+            children up to 13 years old.
+          </p>
+          <a
+            href="https://wa.me/50684971636?text=Hi!%20I'm%20interested%20in%20booking%20a%20nanny%20in%20Nosara.%0A%0AHere%20are%20some%20details%20about%20our%20request%3A%0A%0A%E2%80%A2%20Dates%3A%0A%E2%80%A2%20Number%20of%20children%3A%0A%E2%80%A2%20Children's%20ages%3A%0A%E2%80%A2%20Hours%20needed%3A%0A%E2%80%A2%20Location%20(hotel%2C%20villa%20or%20Airbnb)%3A%0A%E2%80%A2%20Any%20allergies%20or%20medications%20we%20should%20know%20about%3F%0A%0ACould%20you%20please%20let%20me%20know%20your%20availability%3F%0A%0AThank%20you!"
+            target="_blank"
+            rel="noopener"
+          >
+            Book your nanny
           </a>
         </div>
-        <img src="img/kids.webp" alt="kid" class="kid" />
       </div>
     </header>
 
@@ -104,6 +107,31 @@
 
       <div class="cards">
         <div class="card">
+          <img src="img/Fio.webp" alt="Fiorella" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">Fiorella Zamora</h3>
+            <a
+              href="https://www.instagram.com/fiore_zv/"
+              target="_blank"
+              rel="noopener"
+              class="social"
+            >
+              <img src="svg/insta.svg" alt="Instagram" />
+            </a>
+            <p class="card-text" hidden id="info-fio">
+              Hi! My name is Fiorella, I'm 22 years old, and I've been
+              babysitting since I was 13. I have experience looking after
+              children from 10 months to 13 years old. I've always loved babies
+              and children, enjoy playing, exploring, learning new things, and
+              creating fun memories with little ones. I'm a caring, patient, and
+              responsible person who truly enjoys making children feel happy,
+              safe, and loved.
+            </p>
+          </div>
+          <button type="button" class="btn-about" id="btn-fio">About me</button>
+        </div>
+
+        <div class="card">
           <img src="img/Michi.webp" alt="Michelle" class="card-img" />
           <div class="card-body">
             <h3 class="card-title">Michelle López</h3>
@@ -129,28 +157,31 @@
         </div>
 
         <div class="card">
-          <img src="img/Fio.webp" alt="Fiorella" class="card-img" />
+          <img src="img/Cris.webp" alt="Cristina" class="card-img" />
           <div class="card-body">
-            <h3 class="card-title">Fiorella Zamora</h3>
+            <h3 class="card-title">Cristina Cabalceta</h3>
             <a
-              href="https://www.instagram.com/fiore_zv/"
+              href="https://www.instagram.com/xxtiinaaa_/"
               target="_blank"
               rel="noopener"
               class="social"
             >
               <img src="svg/insta.svg" alt="Instagram" />
             </a>
-            <p class="card-text" hidden id="info-fio">
-              Hi! My name is Fiorella, I’m 22 years old, and I’ve been
-              babysitting since I was 13. I have experience caring for children
-              from 10 months to 13 years old. I’ve always loved babies and
-              children, especially spending time with my nieces. I enjoy
-              playing, exploring, learning new things, and creating fun memories
-              with little ones. I’m a caring, patient, and responsible person
-              who truly enjoys making children feel happy, safe, and loved.
+            <p class="card-text" id="info-cris" hidden>
+              Hola! My name is Cristina, I’m 27 years old, and I’m currently
+              studying Psychology, which has helped me better understand
+              children’s needs, emotions, and development. I’m a caring,
+              patient, and responsible person who genuinely enjoys spending time
+              with children. I believe that play is one of the best ways for
+              children to learn, grow, and explore the world around them. I love
+              creating fun, safe, and nurturing environments where little ones
+              can feel happy, confident, and loved!
             </p>
           </div>
-          <button type="button" class="btn-about" id="btn-fio">About me</button>
+          <button type="button" class="btn-about" id="btn-cris">
+            About me
+          </button>
         </div>
       </div>
 
@@ -159,8 +190,9 @@
         <li>
           <h3>Childcare</h3>
           <p>
-            Attentive, loving care for children from a few months old up to 10
-            years old, adapted to each age and to your family's routine.
+            Attentive, loving childcare for children of all ages, available at
+            hotels, villas, and Airbnb rentals. We offer wedding, evening, and
+            full-day babysitting services.
           </p>
         </li>
         <li>
@@ -205,22 +237,38 @@
         </div>
         <div class="cards-rates">
           <div class="card-price">
-            <div class="title-card-rate">Ages 0-4</div>
-            <div class="body-rate">$17</div>
+            <div class="title-card-rate">1 – 3 children</div>
+            <div class="body-rate">$20</div>
             <span>per hour</span>
           </div>
 
           <div class="card-price">
-            <div class="title-card-rate">Ages 5+</div>
-            <div class="body-rate">$20</div>
+            <div class="title-card-rate">More than 3 children</div>
+            <div class="body-rate">$22</div>
             <span>per hour</span>
           </div>
         </div>
-        <p class="rate-note">
-          After 10 PM, the rate is $20 per hour for all ages.
-        </p>
+        <div class="rate-note">
+          <p>
+            Night rate (10 PM – 6 AM): $22/hour, regardless of the number of
+            children.
+          </p>
+        </div>
       </section>
     </section>
+    <section id="gallery" class="gallery">
+      <div class="grid">
+        <div class="grid-item1"></div>
+        <div class="grid-item2"></div>
+        <div class="grid-item3"></div>
+        <div class="grid-item4"></div>
+        <div class="grid-item5"></div>
+        <div class="grid-item6"></div>
+        <div class="grid-item7"></div>
+        <div class="grid-item8"></div>
+      </div>
+    </section>
+
     <footer id="contact" class="footer">
       <div class="footer-content">
         <div class="footer-col">
@@ -265,13 +313,33 @@
       </div>
     </footer>
     <a
-      href="https://wa.me/50684971636"
+      href="https://wa.me/50684971636?text=Hi!%20I'm%20interested%20in%20booking%20a%20nanny%20in%20Nosara.%0A%0AHere%20are%20some%20details%20about%20our%20request%3A%0A%0A%E2%80%A2%20Dates%3A%0A%E2%80%A2%20Number%20of%20children%3A%0A%E2%80%A2%20Children's%20ages%3A%0A%E2%80%A2%20Hours%20needed%3A%0A%E2%80%A2%20Location%20(hotel%2C%20villa%20or%20Airbnb)%3A%0A%E2%80%A2%20Any%20allergies%20or%20medications%20we%20should%20know%20about%3F%0A%0ACould%20you%20please%20let%20me%20know%20your%20availability%3F%0A%0AThank%20you!"
       target="_blank"
       rel="noopener"
       class="whatsbtn"
     >
       <img src="svg/whats.svg" alt="WhatsApp" />
       <span class="whatsbtn-label">Chat with us</span>
+    </a>
+
+    <a
+      href="mailto:nosaranannies0@gmail.com"
+      target="_blank"
+      rel="noopener"
+      class="email-btn"
+    >
+      <img src="svg/email.svg" alt="Email" />
+      <span class="email-label">Email us</span>
+    </a>
+
+    <a
+      href="https://www.instagram.com/nosara.nannies/"
+      target="_blank"
+      rel="noopener"
+      class="instagram"
+    >
+      <img src="svg/insta.svg" alt="Instagram" />
+      <span class="insta-label">Check our IG</span>
     </a>
 
     <script src="index.js"></script>
